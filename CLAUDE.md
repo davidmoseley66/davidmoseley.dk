@@ -2,6 +2,8 @@
 
 Personal IT consultancy website for David Moseley. Single-page React app deployed as a static bundle via nginx in Docker.
 
+**GitHub:** https://github.com/davidmoseley66/davidmoseley.dk
+
 ## Stack
 
 - **Frontend:** Vite 5 + React 18 + TypeScript 5 + Tailwind CSS 3
