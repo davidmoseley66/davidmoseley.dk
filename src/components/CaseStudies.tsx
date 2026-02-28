@@ -65,7 +65,7 @@ export default function CaseStudies({ caseStudies }: CaseStudiesProps) {
                 {study.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="bg-brand-black text-brand-accent text-xs font-medium px-3 py-1 rounded-full border border-brand-border"
+                    className="bg-brand-surface text-brand-accent text-xs font-medium px-3 py-1 rounded-full border border-brand-border"
                   >
                     {tag}
                   </span>

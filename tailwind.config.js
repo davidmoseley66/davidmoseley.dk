@@ -4,19 +4,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-black':   '#0A0A0A',
-        'brand-surface': '#111827',
-        'brand-border':  '#1F2937',
-        'brand-accent':  '#00BFFF',
-        'brand-accent2': '#7C3AED',
-        'brand-white':   '#F5F5F5',
-        'brand-muted':   '#6B7280',
+        'brand-black':   '#EEF2F7',   // page / section background (soft blue-gray)
+        'brand-surface': '#FFFFFF',   // card / alt-section background (white)
+        'brand-border':  '#D1D9E6',   // borders
+        'brand-accent':  '#2563EB',   // primary blue accent
+        'brand-accent2': '#7C3AED',   // secondary violet
+        'brand-white':   '#0F172A',   // primary text (dark on light)
+        'brand-muted':   '#64748B',   // secondary / caption text
       },
       fontSize: {
         'display-xl': ['clamp(3rem, 6vw, 6rem)', { lineHeight: '1.05', letterSpacing: '-0.02em' }],
       },
       backgroundImage: {
-        'hero-glow': 'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,191,255,0.12) 0%, transparent 70%)',
+        'hero-glow': 'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(37,99,235,0.07) 0%, transparent 70%)',
       },
       keyframes: {
         fadeUp: {

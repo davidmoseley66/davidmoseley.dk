@@ -5,18 +5,18 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #0A0A0A;
+    background-color: #EEF2F7;
   }
 
   body {
     font-family: 'Inter', system-ui, sans-serif;
-    color: #F5F5F5;
+    color: #0F172A;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   *:focus-visible {
-    outline: 2px solid #00BFFF;
+    outline: 2px solid #2563EB;
     outline-offset: 3px;
     border-radius: 3px;
   }
@@ -24,7 +24,7 @@
 
 @layer components {
   .dot-grid {
-    background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-image: radial-gradient(circle, rgba(0,0,0,0.05) 1px, transparent 1px);
     background-size: 28px 28px;
   }
 }
